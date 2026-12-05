@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-dark.png" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/profile-light.png" />
-    <img width="760" src="./assets/profile-dark.png" alt="Hannah · @ashwite · Webentwicklung und Grafikdesign. Schriftzug neben drei Skateboard-Decks und Miffy auf einem Raster." />
+    <img width="380" src="./assets/profile-dark.png" alt="Hannah · @ashwite · Webentwicklung und Grafikdesign." />
   </picture>
 </p>
 
